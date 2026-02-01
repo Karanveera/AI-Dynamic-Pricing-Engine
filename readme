@@ -1,0 +1,34 @@
+# 🇮🇳 Dynamic Pricing Engine (End-to-End ML Project)
+
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.68-green)
+![XGBoost](https://img.shields.io/badge/XGBoost-Regression-orange)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+
+## 📌 Project Overview
+The **Dynamic Pricing Engine** is a machine learning-powered system designed to predict the optimal selling price for e-commerce products in real-time. By analyzing market competitors, demand surges, supply levels, and seasonality (weekends), the model maximizes revenue while remaining competitive.
+
+This project demonstrates a full **MLOps lifecycle**: from data simulation and model training (XGBoost) to deployment via a RESTful API (FastAPI) and a user-facing dashboard (Streamlit).
+
+**Current Currency:** Indian Rupee (₹)
+
+## 🚀 Key Features
+* **Predictive Modeling:** Uses XGBoost Regressor trained on 5,000+ synthetic historical transaction records.
+* **Real-Time API:** A robust FastAPI backend that serves predictions with <50ms latency.
+* **Interactive Dashboard:** A Streamlit UI allowing business managers to simulate market conditions and visualize profit margins.
+* **Business Logic:** Incorporates logic for scarcity pricing (low supply) and surge pricing (high demand).
+
+## 📂 Project Structure
+```text
+dynamic-pricing-engine/
+├── backend/                 # FastAPI Application
+│   ├── main.py              # API Endpoints
+│   ├── pricing_model.pkl    # Trained Model Artifact
+│   └── pricing_data.csv     # Dataset used for training
+├── frontend/                # Streamlit Dashboard
+│   └── app.py               # UI Code
+├── model_experiments/       # Data Science Lab
+│   ├── make_big_data.py     # Data Simulator (INR)
+│   └── train_model.py       # Model Training Script
+├── requirements.txt         # Dependencies
+└── README.md                # Documentation
